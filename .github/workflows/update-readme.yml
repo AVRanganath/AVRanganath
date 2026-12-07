@@ -1,0 +1,40 @@
+name: Update Pixel F1 Wheel Telemetry
+
+on:
+  schedule:
+    - cron: "0 */4 * * *" # Every 4 hours
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/build_profile.py"
+      - "assets/src/**"
+      - "README.md"
+
+permissions:
+  contents: write
+
+jobs:
+  build-profile:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install Pillow
+        run: pip install --quiet pillow
+      - name: Generate 16-bit Ferrari Wheel & Telemetry
+        env:
+          GITHUB_TOKEN: ${{ secrets.PROFILE_TOKEN || secrets.GITHUB_TOKEN }}
+          GITHUB_USER: AVRanganath
+        run: python3 scripts/build_profile.py
+      - name: Commit updated pixel telemetry if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/wheel-pixel.gif assets/wheel-pixel-static.png assets/telemetry-cache.json
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: refresh pixel wheel telemetry"
+            git push
+          fi
