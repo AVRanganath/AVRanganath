@@ -150,7 +150,7 @@
       <text x="360" y="200" fill="#f5f8fc" font-size="17" font-weight="700" letter-spacing="1.2">A V RANGANATH<tspan fill="#f5d033" dx="9">#44</tspan></text>
 
       <circle cx="790" cy="195" r="4.2" fill="#00e676" class="anim live-dot" filter="url(#glow-green)"/>
-      <text x="928" y="200" fill="#9eb0c9" font-size="14" font-weight="700" letter-spacing="0.8" text-anchor="end">BLR 30°C · <tspan fill="#00e676">DRY</tspan></text>
+      <text x="928" y="200" fill="#9eb0c9" font-size="14" font-weight="700" letter-spacing="0.8" text-anchor="end">BLR 16°C · <tspan fill="#00e676">DRY</tspan></text>
 
       <!-- Row 1: 3-Column Hero Digital Telemetry -->
       <line x1="536" y1="224" x2="536" y2="292" stroke="#162133" stroke-width="1"/>
@@ -198,8 +198,8 @@
 
       <text x="351" y="457" fill="#8598b3" font-size="12" font-weight="600" letter-spacing="1.0">LIVE DEPLOYMENTS</text>
       <text x="622" y="457" fill="#3cd089" font-size="12" font-weight="700" letter-spacing="0.8" text-anchor="end">200 OK</text>
-      <circle cx="356" cy="479" r="4.2" fill="#00e676" filter="url(#glow-green)"/><circle cx="356" cy="479" r="2" fill="#dcffed"/><text x="369" y="484" fill="#f4f7fb" font-size="15" font-weight="600" letter-spacing="0.3">ranganath.tech</text><text x="622" y="484" fill="#00e676" font-size="15" font-weight="700" text-anchor="end">251ms</text><circle cx="356" cy="505" r="4.2" fill="#00e676" filter="url(#glow-green)"/><circle cx="356" cy="505" r="2" fill="#dcffed"/><text x="369" y="510" fill="#f4f7fb" font-size="15" font-weight="600" letter-spacing="0.3">ringss.app</text><text x="622" y="510" fill="#00e676" font-size="15" font-weight="700" text-anchor="end">261ms</text>
-      <text x="351" y="534" fill="#687c99" font-size="11.5" font-weight="600" letter-spacing="0.6">SYNC DEC 08 · 15:51 IST</text>
+      <circle cx="356" cy="479" r="4.2" fill="#00e676" filter="url(#glow-green)"/><circle cx="356" cy="479" r="2" fill="#dcffed"/><text x="369" y="484" fill="#f4f7fb" font-size="15" font-weight="600" letter-spacing="0.3">ranganath.tech</text><text x="622" y="484" fill="#00e676" font-size="15" font-weight="700" text-anchor="end">441ms</text><circle cx="356" cy="505" r="4.2" fill="#00e676" filter="url(#glow-green)"/><circle cx="356" cy="505" r="2" fill="#dcffed"/><text x="369" y="510" fill="#f4f7fb" font-size="15" font-weight="600" letter-spacing="0.3">ringss.app</text><text x="622" y="510" fill="#00e676" font-size="15" font-weight="700" text-anchor="end">142ms</text>
+      <text x="351" y="534" fill="#687c99" font-size="11.5" font-weight="600" letter-spacing="0.6">SYNC DEC 09 · 04:47 IST</text>
 
       <text x="658" y="457" fill="#8598b3" font-size="12" font-weight="600" letter-spacing="1.0">90D SECTORS</text>
       <text x="928" y="457" fill="#8598b3" font-size="12" font-weight="600" letter-spacing="1.0" text-anchor="end">COMMITS</text>
