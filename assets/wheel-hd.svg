@@ -198,8 +198,8 @@
 
       <text x="351" y="457" fill="#8598b3" font-size="12" font-weight="600" letter-spacing="1.0">LIVE DEPLOYMENTS</text>
       <text x="622" y="457" fill="#3cd089" font-size="12" font-weight="700" letter-spacing="0.8" text-anchor="end">200 OK</text>
-      <circle cx="356" cy="479" r="4.2" fill="#00e676" filter="url(#glow-green)"/><circle cx="356" cy="479" r="2" fill="#dcffed"/><text x="369" y="484" fill="#f4f7fb" font-size="15" font-weight="600" letter-spacing="0.3">ranganath.tech</text><text x="622" y="484" fill="#00e676" font-size="15" font-weight="700" text-anchor="end">166ms</text><circle cx="356" cy="505" r="4.2" fill="#00e676" filter="url(#glow-green)"/><circle cx="356" cy="505" r="2" fill="#dcffed"/><text x="369" y="510" fill="#f4f7fb" font-size="15" font-weight="600" letter-spacing="0.3">ringss.app</text><text x="622" y="510" fill="#00e676" font-size="15" font-weight="700" text-anchor="end">190ms</text>
-      <text x="351" y="534" fill="#687c99" font-size="11.5" font-weight="600" letter-spacing="0.6">SYNC DEC 18 · 10:05 IST</text>
+      <circle cx="356" cy="479" r="4.2" fill="#00e676" filter="url(#glow-green)"/><circle cx="356" cy="479" r="2" fill="#dcffed"/><text x="369" y="484" fill="#f4f7fb" font-size="15" font-weight="600" letter-spacing="0.3">ranganath.tech</text><text x="622" y="484" fill="#00e676" font-size="15" font-weight="700" text-anchor="end">217ms</text><circle cx="356" cy="505" r="4.2" fill="#00e676" filter="url(#glow-green)"/><circle cx="356" cy="505" r="2" fill="#dcffed"/><text x="369" y="510" fill="#f4f7fb" font-size="15" font-weight="600" letter-spacing="0.3">ringss.app</text><text x="622" y="510" fill="#00e676" font-size="15" font-weight="700" text-anchor="end">234ms</text>
+      <text x="351" y="534" fill="#687c99" font-size="11.5" font-weight="600" letter-spacing="0.6">SYNC DEC 18 · 20:17 IST</text>
 
       <text x="658" y="457" fill="#8598b3" font-size="12" font-weight="600" letter-spacing="1.0">90D SECTORS</text>
       <text x="928" y="457" fill="#8598b3" font-size="12" font-weight="600" letter-spacing="1.0" text-anchor="end">COMMITS</text>
